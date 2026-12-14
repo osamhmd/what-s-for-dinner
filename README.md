@@ -4,7 +4,7 @@ A lightweight, interactive front-end web application that generates daily dinner
 
 ## 🚀 Live Demo
 
-- **Live Site:** [View Live Demo](https://osamhmd.github.io/whats-for-dinner/)
+- **Live Site:** [View Live Demo](https://osamhmd.github.io/what-s-for-dinner/)
 - **Repository:** [GitHub Repo](https://github.com/osamhmd/whats-for-dinner)
 
 ## ✨ Key Features
