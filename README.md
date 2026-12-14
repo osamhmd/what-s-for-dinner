@@ -2,6 +2,11 @@
 
 A lightweight, interactive front-end web application that generates daily dinner recipe inspiration using **Vanilla JavaScript** for dynamic DOM updates and state management.
 
+## 🚀 Live Demo
+
+- **Live Site:** [View Live Demo](https://osamhmd.github.io/whats-for-dinner/)
+- **Repository:** [GitHub Repo](https://github.com/osamhmd/whats-for-dinner)
+
 ## ✨ Key Features
 
 - **Smart Randomization:** Displays a new recipe on load or click without repeating the previous meal (`lastRandomNumber` state tracking).
@@ -20,3 +25,14 @@ A lightweight, interactive front-end web application that generates daily dinner
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/osamhmd/whats-for-dinner.git](https://github.com/osamhmd/whats-for-dinner.git)
+   ## 📁 Project Structure
+
+```text
+whats-for-dinner/
+├── index.html          # Main HTML structure
+├── css/
+│   └── style.css       # Custom styles & CSS variables
+├── js/
+│   └── main.js         # Recipes array & DOM logic
+├── images/             # Meal images & icons
+└── README.md           # Project documentation
